@@ -85,7 +85,7 @@
                 "open_issues": 16,
                 "owner": "dbkangaroo",
                 "repo": "kangaroo",
-                "stars": 519,
+                "stars": 518,
                 "topics": [
                   "ai",
                   "data-transfer",
@@ -132,7 +132,7 @@
                 "open_issues": 272,
                 "owner": "tkashkin",
                 "repo": "GameHub",
-                "stars": 2900,
+                "stars": 2901,
                 "topics": [
                   "elementary",
                   "elementary-apps",
@@ -295,11 +295,11 @@
                 "id": 154173536,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:27:15Z",
-                "open_issues": 183,
+                "last_commit": "2026-12-01T23:27:01Z",
+                "open_issues": 176,
                 "owner": "alainm23",
                 "repo": "planify",
-                "stars": 5825,
+                "stars": 5830,
                 "topics": [
                   "caldav",
                   "gtd",
@@ -371,10 +371,10 @@
                 "language": "Vala",
                 "license": "GPL-3.0",
                 "last_commit": "2026-04-23T11:01:15Z",
-                "open_issues": 35,
+                "open_issues": 36,
                 "owner": "pdfpc",
                 "repo": "pdfpc",
-                "stars": 1898,
+                "stars": 1899,
                 "topics": [
                   "multi-monitor",
                   "pdf-viewer",
@@ -427,7 +427,7 @@
                 "id": 115215556,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:33:54Z",
+                "last_commit": "2026-12-01T03:38:31Z",
                 "open_issues": 39,
                 "owner": "phase1geo",
                 "repo": "Minder",
@@ -527,7 +527,7 @@
                 "id": 286141956,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T04:27:02Z",
+                "last_commit": "2026-12-01T04:10:52Z",
                 "open_issues": 10,
                 "owner": "phase1geo",
                 "repo": "Annotator",
@@ -602,7 +602,7 @@
                 "id": 149393279,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T01:43:54Z",
+                "last_commit": "2026-12-01T03:43:07Z",
                 "open_issues": 8,
                 "owner": "phase1geo",
                 "repo": "Outliner",
@@ -749,7 +749,7 @@
                 "open_issues": 127,
                 "owner": "ErikReider",
                 "repo": "SwayNotificationCenter",
-                "stars": 2661,
+                "stars": 2660,
                 "topics": [
                   "adwaita",
                   "gtk",
@@ -812,7 +812,7 @@
                 "id": 98550935,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T08:12:14Z",
+                "last_commit": "2026-12-01T21:14:45Z",
                 "open_issues": 46,
                 "owner": "elementary",
                 "repo": "monitor",
@@ -1390,7 +1390,7 @@
                 "open_issues": 35,
                 "owner": "valum-framework",
                 "repo": "valum",
-                "stars": 238,
+                "stars": 239,
                 "topics": [
                   "asynchronous",
                   "web-framework"
@@ -1457,7 +1457,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T16:51:48.357Z",
+    "last_updated": "2026-12-01T23:48:43.409Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Vala projects",
