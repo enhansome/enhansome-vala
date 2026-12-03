@@ -21,7 +21,7 @@
                 "open_issues": 40,
                 "owner": "akiraux",
                 "repo": "Akira",
-                "stars": 5344,
+                "stars": 5343,
                 "topics": [
                   "appcenter",
                   "design",
@@ -51,7 +51,7 @@
                 "open_issues": 80,
                 "owner": "johanmattssonm",
                 "repo": "birdfont",
-                "stars": 565,
+                "stars": 566,
                 "topics": [
                   "font-editor",
                   "fonts",
@@ -295,11 +295,11 @@
                 "id": 154173536,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T23:27:01Z",
+                "last_commit": "2026-12-02T17:00:22Z",
                 "open_issues": 176,
                 "owner": "alainm23",
                 "repo": "planify",
-                "stars": 5830,
+                "stars": 5834,
                 "topics": [
                   "caldav",
                   "gtd",
@@ -332,10 +332,10 @@
                 "language": "Vala",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-11T15:52:11Z",
-                "open_issues": 690,
+                "open_issues": 691,
                 "owner": "dino",
                 "repo": "dino",
-                "stars": 2509,
+                "stars": 2510,
                 "topics": [
                   "chat",
                   "dino",
@@ -456,7 +456,7 @@
                 "open_issues": 84,
                 "owner": "Philip-Scott",
                 "repo": "Notes-up",
-                "stars": 629,
+                "stars": 630,
                 "topics": [
                   "elementaryos",
                   "linux",
@@ -527,7 +527,7 @@
                 "id": 286141956,
                 "language": "Vala",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T04:10:52Z",
+                "last_commit": "2026-12-02T05:03:48Z",
                 "open_issues": 10,
                 "owner": "phase1geo",
                 "repo": "Annotator",
@@ -749,7 +749,7 @@
                 "open_issues": 127,
                 "owner": "ErikReider",
                 "repo": "SwayNotificationCenter",
-                "stars": 2660,
+                "stars": 2661,
                 "topics": [
                   "adwaita",
                   "gtk",
@@ -1457,7 +1457,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T23:48:43.409Z",
+    "last_updated": "2026-12-03T04:57:39.620Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Vala projects",
@@ -1469,7 +1469,7 @@
       "open_issues": 0,
       "owner": "vala-lang",
       "repo": "awesome-vala",
-      "stars": 235,
+      "stars": 236,
       "topics": [
         "awesome",
         "awesome-list",
